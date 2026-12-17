@@ -1,0 +1,62 @@
+/* Visible keyboard focus on both photographs and solid backgrounds. */
+:focus-visible, .custom-control-input:focus-visible + label {
+  outline: 3px solid #063e84 !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white, 0 0 0 8px white !important;
+}
+#skiplink a:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  padding: 12px 18px;
+  color: white;
+  background: #172536;
+  z-index: 1200;
+}
+.card:focus-within .card-actions, .card-img:focus-within button {
+  opacity: 1 !important;
+  visibility: visible;
+  transform: none;
+}
+.product-heading { font-size: 1rem; line-height: 1.5; margin-bottom: 0; }
+h1.contactus { font-size: 2.25rem; }
+.text-gray-350, .text-gray-400, .text-gray-500, main .text-muted { color: #555 !important; }
+main .text-primary, main a:not(.btn):hover, .nav-link.active, .nav-link:hover, #account a {
+  color: #9e2a20 !important;
+}
+.card-circle, .btn-primary, .btn-white-primary:hover {
+  color: #fff !important;
+  background-color: #9e2a20 !important;
+  border-color: #9e2a20 !important;
+}
+.itemHeader, .itemHeader .btn { color: #fff !important; background: #111; }
+.card-img-overlay p { background: #161616; padding: 4px; }
+#account a, footer a:hover { text-decoration: underline; }
+input.form-control, select.custom-select, .custom-control-label::before { border: 2px solid #636363; }
+#account .custom-control-input:checked + label::before { background-color: #063e84; border-color: #063e84; }
+#account legend { font-weight: 600; }
+#account select { width: 100%; }
+.form-status { margin-top: 12px; font-weight: 600; }
+footer .form-status, footer label { color: #fff; }
+footer form .form-row { align-items: flex-end !important; }
+footer .btn-gray-500 { background: #484848; color: #fff; }
+footer input::placeholder { color: #fff !important; }
+footer a { overflow-wrap: anywhere; }
+@media(max-width: 991px) {
+  #navbarCollapse { display: flex; flex-direction: column; align-items: start; }
+  #navbarCollapse ul { flex-direction: row; flex-wrap: wrap; gap: 16px; margin: 0 !important; }
+  #navbarCollapse a { display: inline-block; padding: 10px 0; }
+}
+@media(max-width: 575px) {
+  footer form .form-row { display: block; }
+  footer form button { margin-top: 12px; }
+  #account { padding: 16px; }
+  h2, .h2 { font-size: 2rem; }
+}
+@media(prefers-reduced-motion: reduce) {
+  * { transition-duration: 0s !important; animation-duration: 0s !important; }
+}
+.custom-control-label { color: #454545 !important; }
+[data-cart-items]::before, [data-cart-items]::after { background-color: #9e2a20 !important; }
+a:focus-visible { text-decoration: underline; }
+.card-body a.text-muted { display: inline-block; min-height: 26px; padding-block: 4px; }
